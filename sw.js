@@ -1,5 +1,5 @@
-const CACHE='koma-e171cc4cc2';
-const FILES=["./","./assets/pdf.worker.min-rsCePomN.mjs","./assets/index-D8RmKhYd.css","./assets/index-DaEurzNn.js","./assets/jszip.min-BSXiiRcs.js","./assets/panel-model-CRnBpYo5.bin","./assets/pageAnalysis.worker-BrWWk_43.js","./icon.png","./manifest.webmanifest"];
+const CACHE='koma-66f3a7ec2b';
+const FILES=["./","./assets/pdf.worker.min-rsCePomN.mjs","./assets/index-BoMM2pj-.css","./assets/index-BDdLz3fM.js","./assets/jszip.min-D1rAymSC.js","./assets/panel-model-CRnBpYo5.bin","./assets/balloon-model-Bscz1YeE.bin","./assets/pageAnalysis.worker-BrzrtCD0.js","./icon.png","./manifest.webmanifest"];
 self.addEventListener('install',(e)=>e.waitUntil(caches.open(CACHE).then((c)=>c.addAll(FILES)).then(()=>self.skipWaiting())));
 self.addEventListener('activate',(e)=>e.waitUntil(caches.keys().then((ks)=>Promise.all(ks.filter((k)=>k.startsWith('koma-')&&k!==CACHE).map((k)=>caches.delete(k)))).then(()=>self.clients.claim())));
 self.addEventListener('fetch',(e)=>{
