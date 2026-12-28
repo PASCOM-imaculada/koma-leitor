@@ -1,4 +1,4 @@
-const CACHE='koma-35b189b4c5';
+const CACHE='koma-a9a4874c15';
 const FILES=["./","./assets/pdf.worker.min-rsCePomN.mjs","./assets/index-BYNQt-nO.css","./assets/index-DioZe5-e.js","./assets/jszip.min-R6TyduWD.js","./assets/panel-model-CRnBpYo5.bin","./assets/balloon-model-Bscz1YeE.bin","./assets/pageAnalysis.worker-BrzrtCD0.js","./icon.png","./manifest.webmanifest"];
 // Só o que está em assets/ muda de nome a cada versão; o resto vem sempre da rede, não da memória do navegador
 const fresh=(f)=>new Request(f,{cache:f.startsWith('./assets/')?'default':'reload'});
