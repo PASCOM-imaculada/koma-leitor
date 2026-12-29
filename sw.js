@@ -1,5 +1,5 @@
-const CACHE='koma-74ac252848';
-const FILES=["./","./assets/pdf.worker.min-rsCePomN.mjs","./assets/index-BYNQt-nO.css","./assets/index-DYeoBJMp.js","./assets/jszip.min-BHSbznTW.js","./assets/panel-model-CU-3TOsk.bin","./assets/balloon-model-Bscz1YeE.bin","./assets/pageAnalysis.worker-BORQQ170.js","./icon.png","./manifest.webmanifest"];
+const CACHE='koma-c6f99aa282';
+const FILES=["./","./assets/pdf.worker.min-rsCePomN.mjs","./assets/index-Dig4eEma.css","./assets/index-D2rVeRtA.js","./assets/jszip.min-g8EZAuRW.js","./assets/balloon-model-Bscz1YeE.bin","./assets/panel-model-CU-3TOsk.bin","./assets/pageAnalysis.worker-D0p4CQAg.js","./icon.png","./manifest.webmanifest"];
 // Só o que está em assets/ muda de nome a cada versão; o resto vem sempre da rede, não da memória do navegador
 const fresh=(f)=>new Request(f,{cache:f.startsWith('./assets/')?'default':'reload'});
 self.addEventListener('install',(e)=>e.waitUntil(caches.open(CACHE).then((c)=>c.addAll(FILES.map(fresh))).then(()=>self.skipWaiting())));
